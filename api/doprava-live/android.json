@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "appId": "doprava-live",
+  "appName": "Doprava Live",
+  "platform": "android",
+  "versionName": "0.9.23",
+  "versionCode": 46,
+  "publishedAt": "2026-12-29T20:43:34.8747246+00:00",
+  "notes": "",
+  "sizeBytes": 54107439,
+  "sha256": "1e1acdb029e399c47bdcd5225a1c81846ccc4c1215718ec613c6fbbc1b0b15e3",
+  "fileType": "apk",
+  "packageId": "cz.dopravalive.app",
+  "certificateSha256": "b4248d75928d7e6d8acf6489532dde9f8d9fee0e2b6ef2d69f53d23348f32ac2",
+  "downloadUrl": "https://github.com/Jirka90/appcenter-dist-doprava-live/releases/download/ac-android-46/package.apk",
+  "installMethod": "browser",
+  "productIdentity": "cz.dopravalive.app",
+  "releaseId": 503002555,
+  "tag": "ac-android-46"
+}
