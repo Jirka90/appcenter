@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "appId": "app-release",
+  "appName": "app-release",
+  "platform": "android",
+  "versionName": "0.9.25",
+  "versionCode": 48,
+  "publishedAt": "2026-12-30T08:16:08.8411245+00:00",
+  "notes": "",
+  "sizeBytes": 54142331,
+  "sha256": "d3e75e13de3c4d06abef29b5b90e1dc33b23ea95b6f0d5e40aec31232da94252",
+  "fileType": "apk",
+  "packageId": "cz.dopravalive.app",
+  "certificateSha256": "b4248d75928d7e6d8acf6489532dde9f8d9fee0e2b6ef2d69f53d23348f32ac2",
+  "downloadUrl": "https://github.com/Jirka90/appcenter-dist-app-release/releases/download/ac-android-48/package.apk",
+  "installMethod": "browser",
+  "productIdentity": "cz.dopravalive.app",
+  "releaseId": 503620270,
+  "tag": "ac-android-48"
+}
