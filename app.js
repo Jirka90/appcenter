@@ -10,15 +10,14 @@ function validRelease(r,a,p){
 function render(){
   const target=$("apps");target.replaceChildren();let count=0;
   const query=$("search").value.trim().toLocaleLowerCase("cs"),filter=$("platform").value;
-  for(const a of catalog){
+  for(const a of [...catalog].sort((a,b)=>String(a.name).localeCompare(String(b.name),"cs"))){
     if(!a.visible||!(/^[a-z0-9][a-z0-9-]{0,47}$/).test(a.id)||!String(a.name+" "+a.description).toLocaleLowerCase("cs").includes(query))continue;
     const groups=Object.entries(a.platforms||{}).filter(([p,v])=>(p==="android"||p==="windows")&&(!filter||p===filter)&&Array.isArray(v)&&validRelease(v[0],a,p));if(!groups.length)continue;
-    const card=el("article"),head=el("div",null,"apphead"),img=el("img");img.src="icons/"+a.id+".png";img.alt="";img.addEventListener("error",()=>img.remove());head.append(img,el("h2",a.name));card.append(head,el("p",a.description));
+    const card=el("article"),head=el("div",null,"apphead"),img=el("img");img.src="icons/"+a.id+".png"+(/^[a-f0-9]{64}$/i.test(a.iconSha256||"")?"?v="+a.iconSha256:"");img.alt="";img.addEventListener("error",()=>img.remove());const title=el("div",null,"appinfo");title.append(el("h2",a.name));if(a.description)title.append(el("p",a.description));head.append(img,title);card.append(head);
     for(const [p,versions] of groups){
       const r=versions[0],section=el("section",null,"release");section.append(el("h3",(p==="android"?"Android":"Windows")+" · "+r.versionName),el("p",(r.sizeBytes/1048576).toFixed(1)+" MB · "+r.fileType.toUpperCase()+" · build "+r.versionCode,"meta"));
       const link=el("a","Stáhnout "+r.fileType.toUpperCase(),"download");link.href=r.downloadUrl;link.rel="noopener noreferrer";section.append(link);
-      const d=el("details");d.append(el("summary","Novinky a kontrolní součet"),el("p",r.notes||"Bez poznámek"),el("code","SHA-256: "+r.sha256));section.append(d);
-      if(validRelease(versions[1],a,p)){const prev=el("details");const a2=el("a","Stáhnout "+versions[1].versionName);a2.href=versions[1].downloadUrl;prev.append(el("summary","Předchozí verze"),a2);section.append(prev)}
+      const d=el("details");d.append(el("summary","Novinky a kontrolní součet"),el("p",r.notes||"Bez poznámek"),el("code","SHA-256 souboru: "+r.sha256));section.append(d);
       card.append(section);
     }
     target.append(card);count++;
