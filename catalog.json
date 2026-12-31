@@ -52,6 +52,38 @@
         ]
       },
       "iconSha256": "ac9b058b2082ab4f7189d82b9e42e47724670670756ac4c38a21888970447cec"
+    },
+    {
+      "id": "techcalc-pro",
+      "name": "TechCalc Pro",
+      "description": "Technick\u00E1 kalkula\u010Dka a pomocn\u00EDk ",
+      "icon": "icons/techcalc-pro.png",
+      "visible": true,
+      "platforms": {
+        "android": [
+          {
+            "schemaVersion": 1,
+            "appId": "techcalc-pro",
+            "appName": "TechCalc Pro",
+            "platform": "android",
+            "versionName": "0.8.14",
+            "versionCode": 29,
+            "publishedAt": "2026-12-31T10:37:52.7284732+00:00",
+            "notes": "",
+            "sizeBytes": 12361427,
+            "sha256": "0aa6c0ac8cbea13050982a3bd576a04948a4898161fc13dc156b1937c0261e26",
+            "fileType": "apk",
+            "packageId": "cz.techcalcpro.app",
+            "certificateSha256": "b4248d75928d7e6d8acf6489532dde9f8d9fee0e2b6ef2d69f53d23348f32ac2",
+            "downloadUrl": "https://github.com/jirka90/appcenter-dist-techcalc-pro/releases/download/ac-android-29/package.apk",
+            "installMethod": "browser",
+            "productIdentity": "cz.techcalcpro.app",
+            "releaseId": 505226072,
+            "tag": "ac-android-29"
+          }
+        ]
+      },
+      "iconSha256": "3c41cdb11f5c8666728a2bf64df6bf831308977369baec74ecbc01072b2b88cd"
     }
   ]
 }
