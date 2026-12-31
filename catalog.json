@@ -2,58 +2,6 @@
   "schemaVersion": 1,
   "apps": [
     {
-      "id": "doprava-live",
-      "name": "Doprava Live",
-      "description": "MHD Teplice a \u00DAsteck\u00FD kraj",
-      "icon": "icons/doprava-live.png",
-      "visible": true,
-      "platforms": {
-        "android": [
-          {
-            "schemaVersion": 1,
-            "appId": "doprava-live",
-            "appName": "Doprava Live",
-            "platform": "android",
-            "versionName": "0.9.32",
-            "versionCode": 55,
-            "publishedAt": "2026-12-31T10:26:23.5908183+00:00",
-            "notes": "",
-            "sizeBytes": 54356404,
-            "sha256": "8c3bf070032f87185a750a5a05b5ed8268926144af1447ba36b2e58ed3a1e3a6",
-            "fileType": "apk",
-            "packageId": "cz.dopravalive.app",
-            "certificateSha256": "b4248d75928d7e6d8acf6489532dde9f8d9fee0e2b6ef2d69f53d23348f32ac2",
-            "downloadUrl": "https://github.com/jirka90/appcenter-dist-doprava-live/releases/download/ac-android-55/package.apk",
-            "installMethod": "browser",
-            "productIdentity": "cz.dopravalive.app",
-            "releaseId": 505214672,
-            "tag": "ac-android-55"
-          },
-          {
-            "schemaVersion": 1,
-            "appId": "doprava-live",
-            "appName": "Doprava Live",
-            "platform": "android",
-            "versionName": "0.9.31",
-            "versionCode": 54,
-            "publishedAt": "2026-12-31T09:48:53.6153999+00:00",
-            "notes": "",
-            "sizeBytes": 54356272,
-            "sha256": "35baf710438ca9ae33e051963d111872c87c24198c8080796fb46cdcbfe28798",
-            "fileType": "apk",
-            "packageId": "cz.dopravalive.app",
-            "certificateSha256": "b4248d75928d7e6d8acf6489532dde9f8d9fee0e2b6ef2d69f53d23348f32ac2",
-            "downloadUrl": "https://github.com/jirka90/appcenter-dist-doprava-live/releases/download/ac-android-54/package.apk",
-            "installMethod": "browser",
-            "productIdentity": "cz.dopravalive.app",
-            "releaseId": 505176598,
-            "tag": "ac-android-54"
-          }
-        ]
-      },
-      "iconSha256": "ac9b058b2082ab4f7189d82b9e42e47724670670756ac4c38a21888970447cec"
-    },
-    {
       "id": "techcalc-pro",
       "name": "TechCalc Pro",
       "description": "Technick\u00E1 kalkula\u010Dka a pomocn\u00EDk ",
@@ -84,6 +32,58 @@
         ]
       },
       "iconSha256": "3c41cdb11f5c8666728a2bf64df6bf831308977369baec74ecbc01072b2b88cd"
+    },
+    {
+      "id": "doprava-live",
+      "name": "Doprava Live",
+      "description": "MHD Teplice a \u00DAsteck\u00FD kraj",
+      "icon": "icons/doprava-live.png",
+      "visible": true,
+      "platforms": {
+        "android": [
+          {
+            "schemaVersion": 1,
+            "appId": "doprava-live",
+            "appName": "Doprava Live",
+            "platform": "android",
+            "versionName": "0.9.33",
+            "versionCode": 56,
+            "publishedAt": "2026-12-31T10:41:24.4328272+00:00",
+            "notes": "",
+            "sizeBytes": 54340120,
+            "sha256": "518755600edb196ae754e218239df683fb3b08ca7b43cec72a355d8dd0fb38a8",
+            "fileType": "apk",
+            "packageId": "cz.dopravalive.app",
+            "certificateSha256": "b4248d75928d7e6d8acf6489532dde9f8d9fee0e2b6ef2d69f53d23348f32ac2",
+            "downloadUrl": "https://github.com/jirka90/appcenter-dist-doprava-live/releases/download/ac-android-56/package.apk",
+            "installMethod": "browser",
+            "productIdentity": "cz.dopravalive.app",
+            "releaseId": 505229496,
+            "tag": "ac-android-56"
+          },
+          {
+            "schemaVersion": 1,
+            "appId": "doprava-live",
+            "appName": "Doprava Live",
+            "platform": "android",
+            "versionName": "0.9.32",
+            "versionCode": 55,
+            "publishedAt": "2026-12-31T10:26:23.5908183+00:00",
+            "notes": "",
+            "sizeBytes": 54356404,
+            "sha256": "8c3bf070032f87185a750a5a05b5ed8268926144af1447ba36b2e58ed3a1e3a6",
+            "fileType": "apk",
+            "packageId": "cz.dopravalive.app",
+            "certificateSha256": "b4248d75928d7e6d8acf6489532dde9f8d9fee0e2b6ef2d69f53d23348f32ac2",
+            "downloadUrl": "https://github.com/jirka90/appcenter-dist-doprava-live/releases/download/ac-android-55/package.apk",
+            "installMethod": "browser",
+            "productIdentity": "cz.dopravalive.app",
+            "releaseId": 505214672,
+            "tag": "ac-android-55"
+          }
+        ]
+      },
+      "iconSha256": "ac9b058b2082ab4f7189d82b9e42e47724670670756ac4c38a21888970447cec"
     }
   ]
 }
